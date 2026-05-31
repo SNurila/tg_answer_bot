@@ -1,0 +1,17 @@
+# Virtual environment internals
+centr-krasok-bot/bin/
+centr-krasok-bot/lib/
+centr-krasok-bot/include/
+centr-krasok-bot/pyvenv.cfg
+
+# Environment variables — never commit real secrets
+.env
+**/.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
